@@ -1,0 +1,11 @@
+{
+  "event_id": "b7ca9071-b2e1-449d-b12e-986d50565e3d",
+  "seat_ids": [
+    "212de3d3-bf0c-4889-b22b-8c605576f3a2",
+    "8afe9a0b-54a7-430b-a32c-3f779ebc5827",
+    "a7e6893e-25ae-4183-b86d-cba5459a56cd"
+  ],
+  "organiser_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMzVlMTVjZS05Y2E3LTRmZjYtYjJkOC0wZmZhMjRiODI1OGEiLCJlbWFpbCI6Im9yZ2FuaXNlckB0YnMtZGV2LmNvbSIsImV4cCI6MTc3NjQ4NTYxMCwiaWF0IjoxNzc2Mzk5MjEwfQ.ECuLFje1DwVCRzPNN5J-qIQHcLeL-di4Ik5Oy29EExE",
+  "user_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkNGMwOTA0My03YWNhLTQwNzctYjExOC0yMjhlMTc0ODJhODgiLCJlbWFpbCI6InVzZXJAdGJzLWRldi5jb20iLCJleHAiOjE3NzY0ODU2MTEsImlhdCI6MTc3NjM5OTIxMX0.XSeBhjoraOzR-_fbrBWX78M1nF9RJwB8ag5ToiUW2Sc",
+  "user_id": "d4c09043-7aca-4077-b118-228e17482a88"
+}
